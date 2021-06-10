@@ -1,0 +1,1 @@
+Download Obsidian.md to view my wiki more clearly.
